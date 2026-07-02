@@ -117,3 +117,10 @@ User        ->     Activity
 - run migration : php artisan migrate
 - running seeding : php artisan db:seed
 - running migration and seeding : php artisan migrate:fresh --seed
+
+## Future Improvements
+- We can get build the frontend and include more features of adding files along with activities.
+- We may include email triggers or application notifications for any lead if added or activities changed.
+
+## Assumption
+- Assuming it as a small b2b sales organization,where potential customers come and enquires/shows interest.
